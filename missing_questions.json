@@ -1,0 +1,512 @@
+[
+  {
+    "paperId": "ncc-2078",
+    "subjectCode": "CSC367",
+    "subjectName": ".NET Centric Computing",
+    "year": "2078",
+    "qId": "20590",
+    "number": "6",
+    "marks": "10 Marks",
+    "text": "Explain about request and response message format with example."
+  },
+  {
+    "paperId": "se-2082",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2082",
+    "qId": "70862",
+    "number": "5",
+    "marks": "5 Marks",
+    "text": "A software project is estimated to be 320 KLOC. Using the COCOMO model, calculate the effort (person-months) and development time (months) for: a) Organic mode b) Embedded mode Use the following formulas: Organic: Effort = 2.4(KLOC)^1.05, Time = 2.5(Effort)^0.38 Embedded: Effort = 3.6(KLOC)^1.20, Time = 2.5(Effort)^0.32"
+  },
+  {
+    "paperId": "se-2080",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2080",
+    "qId": "32878",
+    "number": "10",
+    "marks": "10 Marks",
+    "text": "Draw use case diagram and class diagram for online bus ticketing system."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20697",
+    "number": "3",
+    "marks": "10 Marks",
+    "text": "Discuss different types of risks which are likely to arise in software projects. Briefly explain risk analysis stage during risk management process."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20698",
+    "number": "4",
+    "marks": "10 Marks",
+    "text": "Briefly explain functional, non-functional, and domain requirements."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20699",
+    "number": "5",
+    "marks": "10 Marks",
+    "text": "What are rapid prototyping techniques? Briefly explain different rapid prototyping techniques."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20700",
+    "number": "6",
+    "marks": "10 Marks",
+    "text": "What is formal specification? Discuss interface specification in detail."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20701",
+    "number": "7",
+    "marks": "10 Marks",
+    "text": "What are the activities of architectural design process? Discuss abstract machine model."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20702",
+    "number": "8",
+    "marks": "10 Marks",
+    "text": "What is modular decomposition? Discuss object oriented model of decomposition."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20703",
+    "number": "9",
+    "marks": "10 Marks",
+    "text": "Discuss the importance of use case diagram in object-oriented development. Draw a use case diagram for library system."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20704",
+    "number": "10",
+    "marks": "10 Marks",
+    "text": "What is clean room software development? Discuss the characteristics of cleanroom software development."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20705",
+    "number": "11",
+    "marks": "10 Marks",
+    "text": "Discuss path testing with suitable example."
+  },
+  {
+    "paperId": "se-2076",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2076",
+    "qId": "20706",
+    "number": "12",
+    "marks": "10 Marks",
+    "text": "Write Short notes on: a. Reliability validation b. Reverse engineering"
+  },
+  {
+    "paperId": "se-2079",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2079",
+    "qId": "20555",
+    "number": "9",
+    "marks": "10 Marks",
+    "text": "Draw use case diagram and sequence diagram for online movie ticketing system."
+  },
+  {
+    "paperId": "se-2079",
+    "subjectCode": "CSC364",
+    "subjectName": "Software Engineering",
+    "year": "2079",
+    "qId": "20549",
+    "number": "12",
+    "marks": "10 Marks",
+    "text": "Suppose that a project was estimated to be 400 KLOC. Calculate the effort and development time for organic and semidetached."
+  },
+  {
+    "paperId": "cdc-2082-new",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "2082-new",
+    "qId": "88128",
+    "number": "4",
+    "marks": "5 Marks",
+    "text": "Simulate the process of execution in different phases of a compiler for the statement \"A * B + C – 2.5\"."
+  },
+  {
+    "paperId": "cdc-2082-new",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "2082-new",
+    "qId": "88135",
+    "number": "7",
+    "marks": "5 Marks",
+    "text": "Convert the following expression to 3AC (Three Address Code):  A = B + C + D E = D – A * C MUL(A, E)"
+  },
+  {
+    "paperId": "cdc-2082-new",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "2082-new",
+    "qId": "88137",
+    "number": "9",
+    "marks": "5 Marks",
+    "text": "Compute the LR(0) item set for the grammar, S → aSa | bSb | d."
+  },
+  {
+    "paperId": "cdc-Model-Set-II",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-II",
+    "qId": "72039",
+    "number": "4",
+    "marks": "5 Marks",
+    "text": "Draw the detailed block diagram of a compiler showing all phases with inputs and outputs of each phase. Explain how symbol table and error handler interact with different phases of compilation."
+  },
+  {
+    "paperId": "cdc-Model-Set-II",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-II",
+    "qId": "72042",
+    "number": "5",
+    "marks": "5 Marks",
+    "text": "What is a macro? Differentiate between macro and procedure. Explain macro expansion with example. Show the complete macro expansion for: #define SQUARE(x) ((x) * (x)) #define MAX(a, b) ((a) > (b) ? (a) : (b)) #define CUBE(x) (SQUARE(x) * (x))  result = MAX(SQUARE(3), CUBE(2));"
+  },
+  {
+    "paperId": "cdc-Model-Set-II",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-II",
+    "qId": "72045",
+    "number": "6",
+    "marks": "5 Marks",
+    "text": "What are closure and goto operations in LR parsing? Compute the closure of the following LR(0) item set:  I₀ = {[S' → •S, $]}  Grammar:  S → AB  A → aA | b  B → c  Then compute GOTO(I₀, a) showing all steps."
+  },
+  {
+    "paperId": "cdc-Model-Set-II",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-II",
+    "qId": "72050",
+    "number": "7",
+    "marks": "5 Marks",
+    "text": "Construct the operator-precedence relations (⋖, ≐, ⋗) for the following grammar:  E → E + T | T  T → T * F | F  F → (E) | idBuild the complete operator-precedence table. Parse the string id + id * id using this table showing all stack operations."
+  },
+  {
+    "paperId": "cdc-Model-Set-II",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-II",
+    "qId": "72053",
+    "number": "8",
+    "marks": "5 Marks",
+    "text": "What is a symbol table? Compare different data structures for implementing symbol table: Linear list Hash table Binary search tree Which is most efficient and why? Show hash table implementation for storing the following identifiers using hash function h(x) = (sum of ASCII values) mod 7: Identifiers: {sum, count, avg, total, temp} Use chaining for collision resolution."
+  },
+  {
+    "paperId": "cdc-Model-Set-II",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-II",
+    "qId": "72056",
+    "number": "9",
+    "marks": "5 Marks",
+    "text": "Draw and explain the complete structure of an activation record with all components (return value, actual parameters, control link, access link, saved machine status, local data, temporaries).  Show the activation tree and activation record contents for the following code at the point when factorial(1) is executing:  int factorial(int n) {      if (n <= 1)          return 1;      return n * factorial(n-1);  }  int main() {      int x = factorial(3);  }"
+  },
+  {
+    "paperId": "cdc-Model-Set-II",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-II",
+    "qId": "72061",
+    "number": "10",
+    "marks": "5 Marks",
+    "text": "What is peephole optimization? Explain the following peephole optimization techniques with examples: Redundant load/store elimination Constant folding Strength reduction Use of machine idioms Apply these optimizations to the following assembly code: MOV R0, a MOV b, R0 MOV R0, b ADD R0, R0, #0 MUL R0, R0, #2 MOV R1, #10 ADD R1, R1, #5 MOV R2, #0 ADD R2, R2, R1"
+  },
+  {
+    "paperId": "cdc-Model-Set-II",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-II",
+    "qId": "72065",
+    "number": "11",
+    "marks": "5 Marks",
+    "text": "Construct the flow graph for the following code and identify all basic blocks: 1.  read x 2.  i = 1 3.  sum = 0 4.  prod = 1 5.  if i > x goto 13 6.  square = i * i 7.  sum = sum + square   8.  prod = prod * i 9.  i = i + 1 10. if i <= x goto 6 11. write sum 12. write prod 13. halt  Identify loop invariant code that can be moved out of the loop, if any."
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "71984",
+    "number": "1",
+    "marks": "10 Marks",
+    "text": "What is ambiguous grammar? Explain the \"Dangling Else\" problem with example. Show how to resolve it. Construct the LL(1) parsing table for the following grammar (after removing left recursion if needed): E → E + T | T T → T * F | F   F → (E) | id  Parse the string id + id * id using this table."
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "71989",
+    "number": "2",
+    "marks": "10 Marks",
+    "text": "What is backpatching? Why is it used in code generation? Generate three-address code with backpatching for the following code: while (a < b) {     if (c < d)          x = y + z;     else         x = y - z; }  Also show the quadruples and explain how backpatch function works."
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "71993",
+    "number": "3",
+    "marks": "10 Marks",
+    "text": "Convert the following regular expression to NFA using Thompson's construction: (a|b)*a(a|b)  Then convert this NFA to DFA using subset construction method. Finally, minimize the DFA using state minimization algorithm."
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "71998",
+    "number": "4",
+    "marks": "5 Marks",
+    "text": "What is recursive descent parsing? Write a recursive descent parser for the following grammar: S → aS | bA A → bA | c  Show how it parses the string \"aabc\"."
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "72000",
+    "number": "5",
+    "marks": "5 Marks",
+    "text": "Given the following DFA with states {A, B, C, D, E, F}, minimize it using state minimization algorithm:  Start state: A  Final states: {D, F}  Transitions:  δ(A, 0) = B,  δ(A, 1) = C  δ(B, 0) = D,  δ(B, 1) = E  δ(C, 0) = E,  δ(C, 1) = D  δ(D, 0) = D,  δ(D, 1) = D  δ(E, 0) = F,  δ(E, 1) = F  δ(F, 0) = F,  δ(F, 1) = F  Show all steps clearly including partition refinement."
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "72003",
+    "number": "6",
+    "marks": "5 Marks",
+    "text": "Compute FIRST and FOLLOW for all non-terminals in the grammar:  S → ACB | CbB | Ba  A → da | BC  B → g | ε  C → h | ε  Construct the LL(1) parsing table. Is this grammar LL(1)? Justify your answer."
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "72006",
+    "number": "7",
+    "marks": "5 Marks",
+    "text": "What are handles in LR parsing? Explain handle pruning with example. For the grammar: E → E + T | T T → T * F | F F → (E) | id  Show the handle at each step for reducing the string: id + id * id"
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "72009",
+    "number": "8",
+    "marks": "5 Marks",
+    "text": "What is intermediate code? Explain the advantages of three-address code. Generate three-address code, quadruples, triples, and indirect triples for: a = b * (-c) + d / e"
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "72012",
+    "number": "9",
+    "marks": "5 Marks",
+    "text": "Write syntax-directed definitions for translating boolean expressions into three-address code using backpatching. Generate code for: if (a < b && c > d || e == f)      x = 1; else     x = 0;"
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "72015",
+    "number": "10",
+    "marks": "5 Marks",
+    "text": "Explain the following code optimization techniques with examples: a) Copy propagation  b) Constant folding  c) Dead code elimination  d) Strength reduction Apply all applicable optimizations to: x = 3; y = x; z = x + 5; a = y * 2; b = 8; c = b / 2; d = a + 0;"
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "72021",
+    "number": "11",
+    "marks": "5 Marks",
+    "text": "What is register allocation? Explain register allocation using graph coloring algorithm. Given the following live ranges, perform register allocation with 3 registers available: Variables: a, b, c, d, e  Live ranges overlap: - a and b overlap - b and c overlap   - c and d overlap - d and e overlap - a and c don't overlap - b and e overlap  Draw the interference graph and assign registers."
+  },
+  {
+    "paperId": "cdc-Model-Set-I",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "Model-Set-I",
+    "qId": "72026",
+    "number": "12",
+    "marks": "5 Marks",
+    "text": "Write short notes on: a) Error recovery in parsing (panic mode, phrase-level recovery)  b) Parameter passing mechanisms (call by value, call by reference, call by name)"
+  },
+  {
+    "paperId": "cdc-2080",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "2080",
+    "qId": "32858",
+    "number": "10",
+    "marks": "5 Marks",
+    "text": "Given the following grammar with SLR parsing table, test whether the string \"int * (int + int)\" will be accepted or rejected.  E -> T + E..........(1)  E -> T..........(2)  T -> int*T..........(3)  T -> int..........(4)  T -> (E)..........(5)  STATE\tACTION\tGOTO  \tint\t*\t+\t(\t)\t$\tE\tT 1\tS5\t \t \tS4\t \t \t2\t3 2\t \t \t \t \t \tACC\t \t  3\t \t \tS6\t \tR2\tR2\t \t  4\tS5\t \t \tS4\t \t \t7\t3 5\t \tS8\tR4\t \tR4\tR4\t \t  6\tS5\t \t \tS4\t \t \t9\t3 7\t \t \t \t \tS10\t \t \t  8\tS5\t \t \tS4\t \t \t \t11 9\t \t \t \t \tR1\tR1\t \t  10\t \t \tR5\t \tR5\tR5\t \t  11\t \t \tR3\t \tR3\tR3"
+  },
+  {
+    "paperId": "cdc-2076",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "2076",
+    "qId": "20631",
+    "number": "4",
+    "marks": "10 Marks",
+    "text": "Construct SLR parsing table for the following grammar. S -> aAa | bAb | ba"
+  },
+  {
+    "paperId": "cdc-2078",
+    "subjectCode": "CSC365",
+    "subjectName": "Compiler Design and Construction",
+    "year": "2078",
+    "qId": "20647",
+    "number": "6",
+    "marks": "10 Marks",
+    "text": "Define Left recursive grammar. Remove left recursion from the following grammar. S→SB | Ca B→Bb | c C→aB | a"
+  },
+  {
+    "paperId": "tw-2082",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2082",
+    "qId": "71443",
+    "number": "7",
+    "marks": "5 Marks",
+    "text": "You are managing a mobile app development project. Create a detailed Gantt chart for a 12-week project including phases: requirement gathering (2 weeks), UI/UX design (2 weeks), development (5 weeks), testing (2 weeks), and deployment (1 week). Show dependencies and milestones."
+  },
+  {
+    "paperId": "tw-2075",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2075",
+    "qId": "20744",
+    "number": "1",
+    "marks": "10 Marks",
+    "text": "Write a business letter to a Chinese computer company, Beijing for regular supply of assembled computers and computers parts as you are running a computer shop at New Road, Kathmandu. Include the issues or modality of payment and possible problems in business transaction."
+  },
+  {
+    "paperId": "tw-2075",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2075",
+    "qId": "20745",
+    "number": "2",
+    "marks": "10 Marks",
+    "text": "Write a newspaper article on \"use of computer in Higher education\" using headings subheadings, you should write it thinking about the aim and audience of your writing."
+  },
+  {
+    "paperId": "tw-2075",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2075",
+    "qId": "20746",
+    "number": "3",
+    "marks": "10 Marks",
+    "text": "Write in detail on advantages and disadvantages using Facebook, Twitter and google+ for communication. In your write up use these expressions! in brief, whereas, however, though, even though, at first, in general, finally."
+  },
+  {
+    "paperId": "tw-2075",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2075",
+    "qId": "20747",
+    "number": "4",
+    "marks": "10 Marks",
+    "text": "Explain the importance of using table, illustrations, graphic presentation in an academic writing. Give some suitable examples."
+  },
+  {
+    "paperId": "tw-2075",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2075",
+    "qId": "20748",
+    "number": "5",
+    "marks": "10 Marks",
+    "text": "Define \"simple sentence\", \"complex sentence\" and \"compound sentence\". Give three examples for each type."
+  },
+  {
+    "paperId": "tw-2075",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2075",
+    "qId": "20749",
+    "number": "6",
+    "marks": "10 Marks",
+    "text": "What's technical communication? How does it differ from other types of communication? What features help making communication 'technical'?"
+  },
+  {
+    "paperId": "tw-2078",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2078",
+    "qId": "20469",
+    "number": "6",
+    "marks": "5 Marks",
+    "text": "Requesting him or her to increase incentives for the hardworking employees, write a letter to your employer."
+  },
+  {
+    "paperId": "tw-2078",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2078",
+    "qId": "20472",
+    "number": "7",
+    "marks": "5 Marks",
+    "text": "Think of a time when something went wrong-perhaps a problem at college or work. After identifying and analyzing your audience, write an incident report describing the incident."
+  },
+  {
+    "paperId": "tw-2078",
+    "subjectCode": "CSC379",
+    "subjectName": "Technical Writing",
+    "year": "2078",
+    "qId": "20479",
+    "number": "11",
+    "marks": "5 Marks",
+    "text": "Write a chronological resume highlighting your skills for a job in your field."
+  }
+]

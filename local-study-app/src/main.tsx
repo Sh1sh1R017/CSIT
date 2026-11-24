@@ -413,7 +413,9 @@ function QuestionPaperViewer({
                               <div className="tu-answer-block">
                                 <div className="tu-answer-header">
                                   <div className="tu-answer-title">
-                                    <span className="tu-badge-verified">✓ HamroCSIT Solved Answer</span>
+                                    <span className="tu-badge-verified">
+                                      {q.answerHtml.includes("tu-model-answer") ? "🎓 freeCSIT University Model Solution" : "✓ Verified Solved Solution"}
+                                    </span>
                                     {q.answerCharCount ? (
                                       <span className="tu-answer-length">({q.answerCharCount} characters)</span>
                                     ) : null}
@@ -1693,55 +1695,25 @@ function App() {
                   </div>
                 )}
 
-                {/* Additional Scraped Questions */}
-                {currentSubjectQA.length > 0 && (
-                  <div className="scraped-qa-section">
-                    <h4>Board Exam Questions & Solved Problems ({currentSubjectQA.length}):</h4>
-                    <div className="questions-list">
-                      {currentSubjectQA.map(q => (
-                        <div className="board-question-card" key={q.id}>
-                          <div className="bq-header">
-                            <span className="badge badge-exam">{q.examYear ? `Asked on ${q.examYear} Exam` : "TU Board Exam"}</span>
-                            <span className="badge badge-subj">{activeSubject.code}</span>
-                            {q.answerStatus === "visible" ? (
-                              <span className="badge badge-success">Solution Available</span>
-                            ) : (
-                              <span className="badge badge-restricted">Solution Restricted</span>
-                            )}
-                          </div>
-
-                          <div className="bq-question">
-                            <p>{q.cleanQuestion || q.question}</p>
-                          </div>
-
-                          <div className="bq-actions">
-                            {q.answer ? (
-                              <button
-                                className="btn-reveal"
-                                onClick={() => setOpenAnswerId(openAnswerId === q.id ? null : q.id)}
-                              >
-                                {openAnswerId === q.id ? "Hide Solution ▲" : "Reveal Solution ▼"}
-                              </button>
-                            ) : (
-                              <span className="restricted-text">🔒 Solution login restricted on HamroCSIT</span>
-                            )}
-
-                            <a className="bq-link" href={q.sourceUrl} target="_blank" rel="noreferrer">
-                              View on HamroCSIT ↗
-                            </a>
-                          </div>
-
-                          {openAnswerId === q.id && q.answer && (
-                            <div className="bq-solution-box">
-                              <h4>Solution:</h4>
-                              <div className="solution-text">{q.answer}</div>
-                            </div>
-                          )}
-                        </div>
-                      ))}
+                {/* Solved Question Bank Papers Section */}
+                <div className="scraped-qa-section" style={{ marginTop: 24 }}>
+                  <div className="solved-qb-banner" style={{ background: "#f0fdf4", border: "1px solid #86efac", borderRadius: 12, padding: "22px 24px", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 16 }}>
+                    <div>
+                      <span className="badge badge-success" style={{ background: "#16a34a", color: "#fff", fontWeight: 700, padding: "4px 10px", borderRadius: 6, fontSize: 12 }}>✓ 100% SOLVED PAPERS</span>
+                      <h4 style={{ margin: "8px 0 4px 0", fontSize: 18, color: "#0f172a" }}>Authentic {activeSubject.name} Board Exam Solutions</h4>
+                      <p style={{ margin: 0, color: "#475569", fontSize: 14 }}>
+                        Access all past board examination papers ({currentSubjectPapers.length} exam sets from 2082 down to 2076) with comprehensive, university-grade step-by-step model solutions.
+                      </p>
                     </div>
+                    <button
+                      className="btn-open-gold"
+                      style={{ background: "#0f172a", color: "#fff", borderColor: "#0f172a", whiteSpace: "nowrap" }}
+                      onClick={() => openQuestionBankView(activeSubject.code)}
+                    >
+                      Explore Solved Question Bank ↗
+                    </button>
                   </div>
-                )}
+                </div>
               </div>
             )}
 

@@ -3205,6 +3205,149 @@ body {
   }
 }
 
+/* ==========================================================================
+   UNIVERSITY STUDENT MODEL ANSWERS TYPOGRAPHY & LAYOUTS
+   ========================================================================== */
+.tu-model-answer {
+  color: #1e293b;
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+.tu-model-answer h4 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 22px 0 10px 0;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+.tu-model-answer h5 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 16px 0 8px 0;
+}
+
+.tu-model-answer p {
+  margin-bottom: 12px;
+}
+
+.tu-model-answer ul,
+.tu-model-answer ol {
+  margin: 10px 0 16px 24px;
+}
+
+.tu-model-answer li {
+  margin-bottom: 6px;
+}
+
+.diagram-box,
+.code-box {
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 14px 0 18px 0;
+  overflow-x: auto;
+  border: 1px solid #1e293b;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.diagram-box pre,
+.code-box pre {
+  margin: 0;
+  font-family: "JetBrains Mono", Consolas, "Fira Code", monospace;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.math-box {
+  background: #f8fafc;
+  border-left: 4px solid #16a34a;
+  border-radius: 0 8px 8px 0;
+  padding: 14px 18px;
+  margin: 14px 0 18px 0;
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+.tu-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0 20px 0;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.tu-table th {
+  background: #f1f5f9;
+  color: #0f172a;
+  font-weight: 700;
+  text-align: left;
+  padding: 10px 14px;
+  border: 1px solid #cbd5e1;
+}
+
+.tu-table td {
+  padding: 9px 14px;
+  border: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.tu-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.tu-table tbody tr:hover {
+  background: #f0fdf4;
+}
+
+.letter-box,
+.report-box,
+.resume-box,
+.article-box {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 24px 28px;
+  margin: 16px 0 20px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.resume-header {
+  border-bottom: 2px solid #0f172a;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.resume-header h2 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin: 0 0 6px 0;
+  color: #0f172a;
+}
+
+.report-header {
+  background: #f8fafc;
+  border-left: 4px solid #dc2626;
+  padding: 12px 18px;
+  margin-bottom: 18px;
+  border-radius: 0 6px 6px 0;
+}
+
+.article-box h3 {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 6px;
+  line-height: 1.35;
+}
+
 @media print {
   .portal-nav,
   .breadcrumb-bar,
