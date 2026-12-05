@@ -294,7 +294,7 @@ Complete Linear 3AC:
       <tr>
         <td><strong>$I_1$</strong></td>
         <td><code>S' -&gt; S•</code></td>
-        <td>Accept state on $</td>
+        <td>Accept state on <code>$</code></td>
       </tr>
       <tr>
         <td><strong>$I_2$</strong></td>
@@ -589,7 +589,7 @@ result = MAX(SQUARE(3), CUBE(2));</code></pre>
       </div>
     </li>
   </ol>
-  <p><strong>Evaluation Note:</strong> Since $3 \times 3 = 9$ and $2 \times 2 \times 2 = 8$, the expression evaluates to $9 > 8 ? 9 : 8 = 9$.</p>
+  <p><strong>Evaluation Note:</strong> Since 3 × 3 = 9 and 2 × 2 × 2 = 8, the expression evaluates to 9 &gt; 8 ? 9 : 8 = 9.</p>
 </div>
     `.trim(),
     answerText: `Macro vs Procedure and Macro Expansion
@@ -750,7 +750,7 @@ F -&gt; (E) | id</code></pre>
     <li><code>id</code> has highest precedence over all operators.</li>
     <li><code>*</code> has higher precedence than <code>+</code>.</li>
     <li>Both <code>+</code> and <code>*</code> are left-associative ($+ \\gtrdot +$, $* \\gtrdot *$).</li>
-    <li><code>(</code> yields precedence to operators ($\lessdot$), but <code>)</code> takes precedence ($\gtrdot$).</li>
+    <li><code>(</code> yields precedence to operators ($\\lessdot$), but <code>)</code> takes precedence ($\\gtrdot$).</li>
     <li><code>$</code> has lowest precedence against all terminals.</li>
   </ul>
 
@@ -962,7 +962,7 @@ F -&gt; (E) | id</code></pre>
     <li><code>id</code> has highest precedence over all operators.</li>
     <li><code>*</code> has higher precedence than <code>+</code>.</li>
     <li>Both <code>+</code> and <code>*</code> are left-associative ($+ \\gtrdot +$, $* \\gtrdot *$).</li>
-    <li><code>(</code> yields precedence to operators ($\lessdot$), but <code>)</code> takes precedence ($\gtrdot$).</li>
+    <li><code>(</code> yields precedence to operators ($\\lessdot$), but <code>)</code> takes precedence ($\\gtrdot$).</li>
     <li><code>$</code> has lowest precedence against all terminals.</li>
   </ul>
 

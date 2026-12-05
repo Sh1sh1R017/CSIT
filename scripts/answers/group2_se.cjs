@@ -390,7 +390,7 @@ Multiplicity & Integrity:
   <div class="math-box">
     <p>$$\\text{Risk Exposure (RE)} = \\text{Probability of Occurrence } (P) \\times \\text{Cost of Loss } (C)$$</p>
   </div>
-  <p><em>Example:</em> If the probability of a database server crash is $P = 0.20$ and the recovery cost is $C = \\$50,000$, then $\\text{RE} = 0.20 \\times 50,000 = \\$10,000$.</p>
+  <p><em>Example:</em> If the probability of a database server crash is $P = 0.20$ and the recovery cost is $C = USD 50,000$, then $\\text{RE} = 0.20 \\times 50,000 = USD 10,000$.</p>
 
   <h5>Step 4: Building the Risk Prioritization Matrix (Grid)</h5>
   <table class="tu-table">

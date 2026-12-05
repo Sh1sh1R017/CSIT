@@ -202,6 +202,24 @@ function QuestionPaperViewer({
   const [expandedQId, setExpandedQId] = useState<string | null>(null);
   const [fontSize, setFontSize] = useState<"normal" | "large" | "xlarge">("large");
 
+  // Gracefully replace broken external HamroCSIT wp-content images after R2 migration
+  useEffect(() => {
+    if (!expandedQId) return;
+    const imgs = document.querySelectorAll<HTMLImageElement>(".tu-answer-body img");
+    imgs.forEach((img) => {
+      const replaceBroken = () => {
+        if (img.dataset.fallbackApplied) return;
+        img.dataset.fallbackApplied = "1";
+        const note = document.createElement("div");
+        note.className = "img-fallback-pill";
+        note.textContent = "🖼️ External diagram is private on HamroCSIT (use the text explanation above or open HamroCSIT while signed in).";
+        img.replaceWith(note);
+      };
+      img.addEventListener("error", replaceBroken, { once: true });
+      if (img.complete && img.naturalWidth === 0) replaceBroken();
+    });
+  }, [expandedQId, selectedSubjectCode, selectedYear]);
+
   // Subject's papers filtered by code
   const subjectPapers = useMemo(() => {
     return papers.filter(p => p.subjectCode === selectedSubjectCode);
@@ -219,7 +237,7 @@ function QuestionPaperViewer({
 
   if (!currentPaper) {
     return (
-      <div className="empty-box" style={{ padding: 40, textAlign: "center", background: "#ffffff", borderRadius: 8 }}>
+      <div className="empty-box">
         <h4>No Question Bank papers found for this selection.</h4>
         <p className="muted">Please select another subject or year.</p>
       </div>
@@ -548,6 +566,39 @@ function App() {
   const [data, setData] = useState<PortalData | null>(null);
   const [loading, setLoading] = useState(true);
 
+  // Dark / Light Theme State
+  const [theme, setTheme] = useState<"light" | "dark">(() => {
+    try {
+      const saved = localStorage.getItem("freecsit_theme");
+      if (saved === "dark" || saved === "light") return saved;
+      if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        return "dark";
+      }
+    } catch {
+      // ignore storage errors
+    }
+    return "light";
+  });
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+    try {
+      localStorage.setItem("freecsit_theme", theme);
+    } catch {
+      // ignore
+    }
+  }, [theme]);
+
+  const toggleTheme = () => {
+    document.documentElement.classList.add("theme-switching");
+    setTheme((prev) => (prev === "dark" ? "light" : "dark"));
+    window.requestAnimationFrame(() => {
+      window.requestAnimationFrame(() => {
+        document.documentElement.classList.remove("theme-switching");
+      });
+    });
+  };
+
   // Navigation
   const [currentView, setCurrentView] = useState<"home" | "subject" | "questionbank" | "oldisgold" | "syllabus" | "practicals" | "videos">("home");
   const [activeSubject, setActiveSubject] = useState<SubjectData | null>(null);
@@ -679,7 +730,7 @@ function App() {
       });
   }, []);
 
-  const openSubject = (subj: SubjectData, tab: "kec" | "notes" | "questionbank" | "oldisgold" | "practicals" | "reference" | "syllabus" = "kec") => {
+  const openSubject = (subj: SubjectData, tab: "kec" | "notes" | "questionbank" | "oldisgold" | "practicals" | "reference" | "syllabus" | "videos" = "kec") => {
     setActiveSubject(subj);
     setActiveSubTab(tab);
     setSelectedQbSubjectCode(subj.code);
@@ -1061,15 +1112,25 @@ function App() {
             />
           </div>
 
-          <a
-            className="nav-drive-btn"
-            href={driveRootUrl}
-            target="_blank"
-            rel="noreferrer"
-            title="Access 1.4 GB Google Drive Archive"
-          >
-            ☁️ Drive (1.4 GB)
-          </a>
+          <div className="nav-right-actions">
+            <a
+              className="nav-drive-btn"
+              href={driveRootUrl}
+              target="_blank"
+              rel="noreferrer"
+              title="Access 1.4 GB Google Drive Archive"
+            >
+              ☁️ Drive
+            </a>
+            <button
+              className="theme-toggle-btn"
+              onClick={toggleTheme}
+              aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+              title={theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"}
+            >
+              {theme === "dark" ? "☀️ Light" : "🌙 Dark"}
+            </button>
+          </div>
         </div>
       </nav>
 
@@ -1135,13 +1196,13 @@ function App() {
                 <span className="hero-tag">B.SC. CSIT · SIXTH SEMESTER</span>
                 <h1>Sixth Semester</h1>
                 <p className="hero-desc">
-                  Curated study portal for Tribhuvan University B.Sc. CSIT 6th Semester: 246 curated video lectures with embed players (prioritizing authentic Nepali tutorials), 45 board question papers with 479 unlocked answers, KEC textbooks, and practical code.
+                  Curated study portal for Tribhuvan University B.Sc. CSIT 6th Semester: 246 curated video lectures with embed players (prioritizing authentic Nepali tutorials), 45 board question papers with 530 complete solutions, KEC textbooks, and practical code.
                 </p>
 
                 <div className="hero-stats">
                   <div className="stat-pill"><strong>6</strong> Courses</div>
                   <div className="stat-pill"><strong>45</strong> Board Papers</div>
-                  <div className="stat-pill"><strong>479</strong> Solved Q&As</div>
+                  <div className="stat-pill"><strong>530</strong> Solved Q&amp;As</div>
                   <div className="stat-pill"><strong>{data.videoLectures?.grandTotalVideos || 246}</strong> Video Lectures (🇳🇵 Nepali Prioritized)</div>
                   <div className="stat-pill"><strong>KEC Textbooks</strong></div>
                   <div className="stat-pill"><strong>Old is Gold</strong></div>
@@ -1205,10 +1266,10 @@ function App() {
                       <p className="subject-desc">{subj.description}</p>
 
                       <div className="subject-resource-badges">
-                        <span className="res-badge" title="TU Question Bank Papers" style={{ background: "#dcfce7", color: "#15803d", fontWeight: "bold" }}>
+                        <span className="res-badge res-badge-papers" title="TU Question Bank Papers">
                           📜 {subjectPapersCount} Board Papers
                         </span>
-                        <span className="res-badge" title="Curated Video Lectures (freeCSIT)" style={{ background: "#ede9fe", color: "#6d28d9", fontWeight: "bold" }}>
+                        <span className="res-badge res-badge-videos" title="Curated Video Lectures (freeCSIT)">
                           🎬 {subjectVidsCount} Videos
                         </span>
                         <span className="res-badge" title="KEC Textbook Chapters">
@@ -1232,7 +1293,7 @@ function App() {
                         <button className="btn-action primary" onClick={() => openSubject(subj, "questionbank")}>
                           📜 Question Bank
                         </button>
-                        <button className="btn-action" style={{ background: "#f3e8ff", color: "#7e22ce", borderColor: "#d8b4fe", fontWeight: "bold" }} onClick={() => openSubject(subj, "videos")}>
+                        <button className="btn-action btn-action-videos" onClick={() => openSubject(subj, "videos")}>
                           🎬 Videos ({subjectVidsCount})
                         </button>
                         <button className="btn-action" onClick={() => openSubject(subj, "kec")}>
@@ -1313,7 +1374,7 @@ function App() {
             {/* SUBJECT SECTIONS: EACH SUBJECT IN A DIFFERENT SECTION */}
             <div className="video-subjects-sections-container">
               {filteredVideoSubjects.length === 0 ? (
-                <div className="empty-box" style={{ padding: 40, textAlign: "center", background: "#ffffff", borderRadius: 8 }}>
+                <div className="empty-box">
                   <h4>No videos matched your filter or search query.</h4>
                   <p className="muted">Try clearing the search or choosing another subject.</p>
                 </div>
@@ -1697,17 +1758,16 @@ function App() {
 
                 {/* Solved Question Bank Papers Section */}
                 <div className="scraped-qa-section" style={{ marginTop: 24 }}>
-                  <div className="solved-qb-banner" style={{ background: "#f0fdf4", border: "1px solid #86efac", borderRadius: 12, padding: "22px 24px", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 16 }}>
+                  <div className="solved-qb-banner">
                     <div>
-                      <span className="badge badge-success" style={{ background: "#16a34a", color: "#fff", fontWeight: 700, padding: "4px 10px", borderRadius: 6, fontSize: 12 }}>✓ 100% SOLVED PAPERS</span>
-                      <h4 style={{ margin: "8px 0 4px 0", fontSize: 18, color: "#0f172a" }}>Authentic {activeSubject.name} Board Exam Solutions</h4>
-                      <p style={{ margin: 0, color: "#475569", fontSize: 14 }}>
+                      <span className="badge badge-success">✓ 100% SOLVED PAPERS</span>
+                      <h4>Authentic {activeSubject.name} Board Exam Solutions</h4>
+                      <p>
                         Access all past board examination papers ({currentSubjectPapers.length} exam sets from 2082 down to 2076) with comprehensive, university-grade step-by-step model solutions.
                       </p>
                     </div>
                     <button
-                      className="btn-open-gold"
-                      style={{ background: "#0f172a", color: "#fff", borderColor: "#0f172a", whiteSpace: "nowrap" }}
+                      className="btn-open-gold btn-explore-solved"
                       onClick={() => openQuestionBankView(activeSubject.code)}
                     >
                       Explore Solved Question Bank ↗
@@ -1915,16 +1975,16 @@ function App() {
             </div>
 
             {/* Callout to Question Bank */}
-            <div className="old-gold-hero-card" style={{ marginBottom: 28, background: "#ecfdf5", borderColor: "#a7f3d0" }}>
+            <div className="old-gold-hero-card tu-format-callout" style={{ marginBottom: 28 }}>
               <div className="ogh-details">
-                <span className="badge badge-success" style={{ background: "#059669", color: "#ffffff" }}>AUTHENTIC TU EXAM FORMAT</span>
-                <h3 style={{ color: "#065f46" }}>Looking for Question Banks Organized by Exam Year?</h3>
-                <p style={{ color: "#047857" }}>
+                <span className="badge badge-success">AUTHENTIC TU EXAM FORMAT</span>
+                <h3>Looking for Question Banks Organized by Exam Year?</h3>
+                <p>
                   View the full Tribhuvan University Examination Papers with Section A / Section B division and marks breakdown exactly as published on HamroCSIT.
                 </p>
               </div>
               <div className="ogh-action">
-                <button className="btn-open-gold" style={{ background: "#059669" }} onClick={() => openQuestionBankView("CSC370")}>
+                <button className="btn-open-gold btn-callout-explore" onClick={() => openQuestionBankView("CSC370")}>
                   📜 Open TU Question Bank Explorer →
                 </button>
               </div>
@@ -2133,7 +2193,7 @@ function App() {
             <span>⚡ 6 Core Courses</span>
             <span>🎬 {data?.videoLectures?.grandTotalVideos || 246} Video Lectures</span>
             <span>📜 45 Board Question Papers</span>
-            <span>✓ 479 Unlocked Solutions</span>
+            <span>✓ 530 Solved Solutions</span>
             <span>📚 903 Reference Files</span>
           </div>
           <p className="footer-disclaimer">
